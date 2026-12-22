@@ -1,5 +1,7 @@
 # Universitetet i Agder (UiA) – Helhetlig Virksomhetsstyring & Forecast Datamodell (Power BI / PBIP)
 
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Universitetet i Agder (UiA). Figures are for demonstration only. Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/).
+
 [![Power BI](https://img.shields.io/badge/Power_BI-PBIP_%2F_TMDL-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Fabric DevMode](https://img.shields.io/badge/Microsoft_Fabric-Git_Integrated-0078D4?logo=microsoft)](https://learn.microsoft.com/power-bi/developer/projects/projects-overview)
 [![DFØ SRS](https://img.shields.io/badge/Regnskap-DFØ_SRS_R--102%2F2025-004B87)](https://dfo.no/)
